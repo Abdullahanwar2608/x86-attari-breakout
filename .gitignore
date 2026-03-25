@@ -1,0 +1,11 @@
+# Assembled output
+*.com
+
+# Object files
+*.o
+
+# Editor / OS artifacts
+*.swp
+*~
+.DS_Store
+Thumbs.db
